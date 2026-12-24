@@ -1,5 +1,8 @@
 name: Terraform Plan
+
 on:
+  workflow_dispatch:
+  
   pull_request:
     branches:
       - main
@@ -34,7 +37,7 @@ jobs:
         run: |
           terraform init \
             -backend-config="resource_group_name=tfstate-rg" \
-            -backend-config="storage_account_name=tfstate3147529080" \
+            -backend-config="storage_account_name=tfstate178023779" \
             -backend-config="container_name=tfstate" \
             -backend-config="key=terraform.tfstate"
 
